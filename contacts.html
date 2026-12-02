@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контакти видавництва Lawrone, форма передзамовлення книжок та подачі рукопису для авторів.">
+  <title>Контакти та Заявки — Lawrone</title>
+  <link rel="icon" href="images/logo2.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html">
+      <img src="images/logo.png" alt="Логотип видавництва Lawrone" width="300">
+    </a>
+    <nav aria-label="Головна навігація">
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="about.html">Про видавництво</a></li>
+        <li><a href="contacts.html">Контакти та Заявки</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Контакти та Заявки</h1>
+      <p>Зв'яжіться з нами для оформлення передзамовлення, співпраці або подачі власного рукопису.</p>
+    </section>
+
+    <section>
+      <h2>Контактна інформація</h2>
+      <ul>
+        <li><strong>Адреса редакції:</strong> м. Київ, вул. Ярославів Вал, 14</li>
+        <li><strong>Електронна пошта:</strong> <a href="mailto:hello@lawrone.ua">hello@lawrone.ua</a></li>
+        <li><strong>Телефон:</strong> <a href="tel:+380441234567">+38 (044) 123-45-67</a></li>
+        <li><strong>Графік роботи:</strong> Пн–Пт, 10:00 – 19:00</li>
+        <li><strong>Соціальні мережі:</strong> <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a> | <a href="https://t.me" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Форма передзамовлення та подачі рукопису</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="fullname">Ваше ім'я та прізвище:</label>
+          <input type="text" id="fullname" name="fullname" required minlength="2" placeholder="Наприклад, Анастасія Ходачинська">
+        </div>
+
+        <div>
+          <label for="email">Електронна пошта:</label>
+          <input type="email" id="email" name="email" required placeholder="name@example.com">
+        </div>
+
+        <div>
+          <label for="phone">Номер телефону (10 цифр):</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" title="Введіть 10 цифр номера, наприклад 0991234567" placeholder="0991234567">
+        </div>
+
+        <div>
+          <label for="topic">Тема звернення:</label>
+          <select id="topic" name="topic" required>
+            <option value="" disabled selected>Оберіть тему звернення</option>
+            <option value="preorder">Передзамовлення / покупка книги</option>
+            <option value="manuscript">Подача рукопису (для авторів-початківців)</option>
+            <option value="general">Загальне питання</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="message">Повідомлення (назва книги або короткий опис рукопису):</label>
+          <textarea id="message" name="message" rows="5" required minlength="10" placeholder="Вкажіть назву книги для замовлення або жанр і короткий опис вашого рукопису..."></textarea>
+        </div>
+
+        <div>
+          <input type="checkbox" id="consent" name="consent" required>
+          <label for="consent">Я погоджуюсь на обробку персональних даних</label>
+        </div>
+
+        <button type="submit">Надіслати заявку</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Видавництво «Lawrone».</p>
+    <p>Пошта: <a href="mailto:hello@lawrone.ua">hello@lawrone.ua</a> | Телефон: <a href="tel:+380441234567">+38 (044) 123-45-67</a></p>
+  </footer>
+</body>
+</html>
