@@ -1,0 +1,171 @@
+/* шапка та навігація*/
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--bg-header);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 14px max(20px, calc((100% - 1200px) / 2));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+header > a img {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* бургер-меню для мп*/
+.menu-toggle {
+  display: none;
+}
+
+.burger {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 22px;
+  cursor: pointer;
+}
+
+.burger span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background-color: var(--text-main);
+  border-radius: 2px;
+  transition: transform var(--transition), opacity var(--transition);
+}
+
+.menu-toggle:checked + .burger span:nth-child(1) {
+  transform: translateY(10px) rotate(45deg);
+}
+
+.menu-toggle:checked + .burger span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle:checked + .burger span:nth-child(3) {
+  transform: translateY(-10px) rotate(-45deg);
+}
+
+header nav {
+  display: none;
+  width: 100%;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.menu-toggle:checked ~ nav {
+  display: block;
+}
+
+header nav ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+header nav a {
+  display: inline-block;
+  color: var(--text-main);
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;
+}
+
+header nav a:hover {
+  color: var(--accent-rose);
+  border-bottom-color: var(--accent-rose);
+}
+
+/* основний конт */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 20px 56px;
+}
+
+main > section {
+  margin-bottom: 36px;
+}
+
+/* CSS Grid для сітки карток книжок */
+section:has(> article) {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+section:has(> article) > h2 {
+  grid-column: 1 / -1;
+  margin-bottom: 4px;
+}
+
+/*Підвал сайту */
+footer {
+  background-color: var(--bg-header);
+  border-top: 1px solid var(--border-subtle);
+  padding: 28px 20px;
+  text-align: center;
+}
+
+footer p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  margin-bottom: 6px;
+}
+
+footer p:last-child {
+  margin-bottom: 0;
+}
+
+/* планшети (від 640px)*/
+@media (min-width: 640px) {
+  main {
+    padding: 36px 28px 64px;
+  }
+
+  section:has(> article) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Десктопи від 960px */
+@media (min-width: 960px) {
+  .burger {
+    display: none;
+  }
+
+  header nav {
+    display: block;
+    width: auto;
+    padding-top: 0;
+    border-top: none;
+  }
+
+  header nav ul {
+    flex-direction: row;
+    align-items: center;
+    gap: 28px;
+  }
+
+  header > a img {
+    height: 52px;
+  }
+
+  section:has(> article) {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+}

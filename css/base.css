@@ -1,0 +1,125 @@
+:root {
+  --bg-header: #050205;
+  --bg-main: #140919;
+  --bg-card: #23162E;
+  --bg-highlight: #2E2B4D;
+  --accent-btn: #4E325C;
+  --accent-rose: #C49AA6;
+  --text-main: #F3EFE6;
+  --text-muted: #B5ACA6;
+  --border-subtle: rgba(196, 154, 166, 0.22);
+  --color-ok: #68B984;
+  --color-error: #E56B6F;
+
+  --font-heading: 'Inter Tight', system-ui, sans-serif;
+  --font-body: 'Raleway', system-ui, -apple-system, sans-serif;
+  --radius: 14px;
+  --transition: 0.25s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-main);
+  background-image:
+    linear-gradient(to right, var(--bg-main) 46%, transparent 72%),
+    url('../images/fon.png');
+  background-repeat: no-repeat;
+  background-position: center, right 78px;
+  background-size: 100% 100%, clamp(340px, 44vw, 760px);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  line-height: 1.65;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  color: var(--text-main);
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(1.75rem, 4vw, 2.6rem);
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: clamp(1.35rem, 3vw, 1.9rem);
+  margin-bottom: 20px;
+  color: var(--accent-rose);
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 12px;
+  color: var(--text-main);
+}
+
+strong {
+  color: var(--accent-rose);
+  font-weight: 600;
+}
+
+a {
+  color: var(--accent-rose);
+  text-decoration: none;
+  transition: color var(--transition), background-color var(--transition), border-color var(--transition);
+}
+
+a:hover {
+  color: var(--text-main);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-rose);
+  outline-offset: 3px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+ul, ol {
+  padding-left: 22px;
+  margin-bottom: 16px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+li::marker {
+  color: var(--accent-rose);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
