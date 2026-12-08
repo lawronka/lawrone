@@ -25,6 +25,7 @@
         <li><a href="catalog.html">Каталог</a></li>
         <li><a href="about.html">Про видавництво</a></li>
         <li><a href="contacts.html">Контакти та Заявки</a></li>
+        <li><button type="button" id="theme-toggle" class="theme-btn">Змінити тему</button></li>
       </ul>
     </nav>
   </header>
@@ -39,7 +40,7 @@
     <section>
       <h2>Новинки та бестселери</h2>
 
-      <article>
+      <article class="book-card">
         <img src="images/book1.jpg" alt="Обкладинка книги Нічна вилазка" width="220" loading="lazy">
         <h3>Нічна вилазка</h3>
         <p><strong>Автор:</strong> EVELYNH</p>
@@ -48,7 +49,7 @@
         <p><a href="catalog.html">Детальніше в каталозі</a></p>
       </article>
 
-      <article>
+      <article class="book-card">
         <img src="images/book2.jpg" alt="Обкладинка книги Полювання на Аделіну" width="220" loading="lazy">
         <h3>Полювання на Аделіну</h3>
         <p><strong>Автор:</strong> Х. Д. Карлтон</p>
@@ -57,7 +58,7 @@
         <p><a href="catalog.html">Детальніше в каталозі</a></p>
       </article>
 
-      <article>
+      <article class="book-card">
         <img src="images/book3.jpg" alt="Pure" width="220" loading="lazy">
         <h3>Pure</h3>
         <p><strong>Автор:</strong> Софія Кравчук</p>
@@ -76,6 +77,12 @@
         <li>Презентація та продаж твору в каталозі видавництва.</li>
       </ul>
       <p><a href="about.html">Дізнатися умови публікації</a></p>
+      <div class="accordion-block">
+        <button type="button" id="more-btn" class="accordion-btn">Показати більше</button>
+        <div id="more-content" class="accordion-content" hidden>
+          <p>Редакція «Lawrone» приймає рукописи від українських авторів обсягом від 150 тисяч знаків. Кожен текст проходить безкоштовне первинне читання, після чого автор отримує зворотний зв'язок протягом 14 робочих днів та пропозицію щодо видання в серії «Дебют автора».</p>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -83,5 +90,6 @@
     <p>© 2026 Видавництво «Lawrone».</p>
     <p>Пошта: <a href="mailto:hello@lawrone.ua">og@lawrone.ua</a> | Телефон: <a href="tel:+3804411334">+38 (044) 123-45-67</a></p>
   </footer>
+  <script src="./js/main.js"></script>
 </body>
 </html>
